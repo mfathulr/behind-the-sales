@@ -40,6 +40,9 @@ data/processed/*
 .env
 .env.*
 
+# Local working documentation (excluded from Git per owner preference)
+docs/
+
 # OS & IDE files
 .DS_Store
 Thumbs.db
