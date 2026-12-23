@@ -40,10 +40,11 @@ data/processed/*
 .env
 .env.*
 
-# Local working documentation, intermediate reports & Tableau WIP
+# Local working documentation, intermediate reports, agent skills & Tableau WIP
 docs/
 reports/
 dashboards/
+.agents/
 
 # OS & IDE files
 .DS_Store
