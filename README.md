@@ -1,12 +1,12 @@
 # Behind the Sales
 
-**Retail Performance & Customer Behavior Analytics** — a Senior Data Analyst portfolio project transforming raw transactional data (UCI Online Retail II) into auditable SQL models, governed KPIs, and executive-ready Tableau dashboards.
+**Retail Performance & Customer Behavior Analytics:** an end-to-end data analytics portfolio project transforming raw transactional data (UCI Online Retail II) into auditable SQL models, governed KPIs, and executive-ready Tableau dashboards.
 
 ## Tech Stack
 
 - **Database:** DuckDB (embedded analytical database)
 - **Transformation Layer:** SQL (`sql/`)
-- **Engineering & Validation:** Python (`src/behind_the_sales/`), `pytest`, `ruff`
+- **Engineering & Validation:** Python (`src/`), `pytest`, `ruff`
 - **Intermediate Storage:** Parquet
 - **BI & Visualization:** Tableau
 - **Environment Management:** `uv` (Python 3.12)

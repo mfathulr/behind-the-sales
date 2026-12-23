@@ -40,8 +40,9 @@ data/processed/*
 .env
 .env.*
 
-# Local working documentation (excluded from Git per owner preference)
+# Local working documentation & intermediate reports (consolidated into presentation/)
 docs/
+reports/
 
 # OS & IDE files
 .DS_Store

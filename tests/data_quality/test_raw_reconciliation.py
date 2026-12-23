@@ -4,7 +4,7 @@ import json
 
 import duckdb
 
-from behind_the_sales.config import get_project_root, load_dataset_config, load_project_config
+from src.config import get_project_root, load_dataset_config, load_project_config
 
 
 def test_duckdb_raw_table_reconciles_to_source_audit() -> None:

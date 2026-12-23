@@ -6,10 +6,10 @@ from pathlib import Path
 import duckdb
 from openpyxl import Workbook
 
-from behind_the_sales.config import get_project_root
-from behind_the_sales.ingestion.extract_parquet import extract_workbook_to_parquet
-from behind_the_sales.ingestion.load_duckdb_raw import load_raw_to_duckdb
-from behind_the_sales.ingestion.manifest import verify_source_checksum
+from src.config import get_project_root
+from src.ingestion.extract_parquet import extract_workbook_to_parquet
+from src.ingestion.load_duckdb_raw import load_raw_to_duckdb
+from src.ingestion.manifest import verify_source_checksum
 
 
 def test_real_source_manifest_checksum_matches_immutable_raw_file() -> None:

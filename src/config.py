@@ -8,7 +8,7 @@ import yaml
 
 def get_project_root() -> Path:
     """Return the repository root directory."""
-    return Path(__file__).resolve().parents[2]
+    return Path(__file__).resolve().parents[1]
 
 
 def load_yaml_config(relative_path: str) -> dict[str, Any]:

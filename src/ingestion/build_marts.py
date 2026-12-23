@@ -8,8 +8,8 @@ from typing import Any
 
 import duckdb
 
-from behind_the_sales.config import get_project_root, load_project_config
-from behind_the_sales.ingestion.build_warehouse import execute_sql_folders
+from src.config import get_project_root, load_project_config
+from src.ingestion.build_warehouse import execute_sql_folders
 
 PHASE_03_FOLDERS = (
     "05_marts",
@@ -103,7 +103,7 @@ def render_phase03_reconciliation_md(
     """Render Phase 03 reconciliation and Tableau export evidence report."""
     k = summary["kpis"]
     lines = [
-        "# Phase 03 — Analytical Marts & KPI Reconciliation Report",
+        "# Phase 03: Analytical Marts & KPI Reconciliation Report",
         "",
         f"- **Generated at (UTC):** `{summary['generated_at_utc']}`",
         "",

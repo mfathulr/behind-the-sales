@@ -7,7 +7,7 @@ from typing import Any
 
 import duckdb
 
-from behind_the_sales.config import get_project_root, load_dataset_config, load_project_config
+from src.config import get_project_root, load_dataset_config, load_project_config
 
 
 def load_raw_to_duckdb(

@@ -9,7 +9,7 @@ from typing import Any
 
 import duckdb
 
-from behind_the_sales.config import get_project_root, load_project_config
+from src.config import get_project_root, load_project_config
 
 
 def profile_raw_table(db_path: Path) -> dict[str, Any]:
@@ -391,7 +391,7 @@ def profile_raw_table(db_path: Path) -> dict[str, Any]:
 def render_schema_profile_md(profile: dict[str, Any]) -> str:
     """Render Task 01E Schema Profile Markdown report."""
     lines = [
-        "# Task 01E — DuckDB Raw Schema Profile (`raw.online_retail_lines`)",
+        "# Task 01E: DuckDB Raw Schema Profile (`raw.online_retail_lines`)",
         "",
         f"- **Profiled at (UTC):** `{profile['profiled_at_utc']}`",
         f"- **Total rows:** `{profile['total_rows']:,}`",
@@ -433,7 +433,7 @@ def render_dq_profile_md(profile: dict[str, Any]) -> str:
     md = profile["multi_description_audit"]
 
     lines = [
-        "# Task 01F — Data Quality Profile (`raw.online_retail_lines`)",
+        "# Task 01F: Data Quality Profile (`raw.online_retail_lines`)",
         "",
         f"- **Profiled at (UTC):** `{profile['profiled_at_utc']}`",
         f"- **Total raw rows:** `{profile['total_rows']:,}`",

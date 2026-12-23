@@ -8,7 +8,7 @@ from typing import Any
 
 import duckdb
 
-from behind_the_sales.config import get_project_root, load_project_config
+from src.config import get_project_root, load_project_config
 
 PHASE_02_FOLDERS = (
     "02_staging",
@@ -109,7 +109,7 @@ def collect_phase02_reconciliation(db_path: Path) -> dict[str, Any]:
 def render_reconciliation_md(rec: dict[str, Any]) -> str:
     """Render Phase 02 modeling reconciliation report as Markdown."""
     lines = [
-        "# Phase 02 — SQL Modeling & Row Reconciliation Report",
+        "# Phase 02: SQL Modeling & Row Reconciliation Report",
         "",
         f"- **Generated at (UTC):** `{rec['generated_at_utc']}`",
         "",

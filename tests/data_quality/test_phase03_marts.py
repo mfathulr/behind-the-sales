@@ -4,8 +4,8 @@ import csv
 
 import duckdb
 
-from behind_the_sales.config import get_project_root, load_project_config
-from behind_the_sales.ingestion.build_marts import EXPORT_TABLES
+from src.config import get_project_root, load_project_config
+from src.ingestion.build_marts import EXPORT_TABLES
 
 
 def _connect() -> duckdb.DuckDBPyConnection:

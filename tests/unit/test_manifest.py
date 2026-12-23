@@ -4,7 +4,7 @@ import hashlib
 import json
 from pathlib import Path
 
-from behind_the_sales.ingestion.manifest import (
+from src.ingestion.manifest import (
     build_source_manifest,
     compute_sha256,
     verify_source_checksum,

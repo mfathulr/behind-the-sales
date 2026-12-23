@@ -1,4 +1,4 @@
--- Phase 02: Staging model — standardized types, audit flags, and mutually exclusive categories.
+-- Phase 02: Staging model: standardized types, audit flags, and mutually exclusive categories.
 -- Preserves 100% of rows from raw.online_retail_lines (1:1 reconciliation).
 
 CREATE OR REPLACE TABLE staging.stg_retail_lines AS

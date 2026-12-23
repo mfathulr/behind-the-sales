@@ -8,7 +8,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 from typing import Any
 
-from behind_the_sales.config import get_project_root, load_dataset_config
+from src.config import get_project_root, load_dataset_config
 
 
 def compute_sha256(file_path: Path, chunk_size: int = 1024 * 1024) -> str:

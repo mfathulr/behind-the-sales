@@ -5,7 +5,7 @@ from pathlib import Path
 
 from openpyxl import Workbook
 
-from behind_the_sales.ingestion.source_audit import (
+from src.ingestion.source_audit import (
     audit_excel_workbook,
     render_audit_markdown,
 )
@@ -104,6 +104,6 @@ def test_audit_excel_workbook_detects_schema_counts_and_overlap(tmp_path: Path) 
     assert sheet0["null_counts"]["Invoice"] == 0
 
     markdown = render_audit_markdown(audit)
-    assert "Task 01A — Local Source-File Audit Report" in markdown
+    assert "Task 01A: Local Source-File Audit Report" in markdown
     assert "`Year 2009-2010`" in markdown
     assert "`Customer ID`" in markdown

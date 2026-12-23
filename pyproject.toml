@@ -18,12 +18,15 @@ dependencies = [
 
 [dependency-groups]
 dev = [
+    "ipykernel>=7.4.0",
+    "matplotlib>=3.11.2",
+    "nbclient>=0.11.0",
     "pytest>=8.3.0",
     "ruff>=0.8.0",
 ]
 
 [tool.hatch.build.targets.wheel]
-packages = ["src/behind_the_sales"]
+packages = ["src"]
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

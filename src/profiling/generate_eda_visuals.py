@@ -5,7 +5,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-from behind_the_sales.config import get_project_root
+from src.config import get_project_root
 
 
 def build_monthly_svg(monthly: list[dict]) -> str:
@@ -24,7 +24,7 @@ def build_monthly_svg(monthly: list[dict]) -> str:
         f'viewBox="0 0 {width} {height}" style="font-family:Segoe UI,Arial,sans-serif;'
         f'background:#ffffff;">',
         '<text x="75" y="26" font-size="16" font-weight="700" fill="#1e293b">'
-        "Monthly Raw Positive Sales Value (GBP) — Before Overlap Removal</text>",
+        "Monthly Raw Positive Sales Value (GBP): Before Overlap Removal</text>",
         '<text x="75" y="42" font-size="11" fill="#64748b">'
         "Note: 2010-12 is inflated by 9-day cross-sheet overlap (22,523 duplicate rows); "
         "2011-12 is partial (ends Dec 9).</text>",
@@ -93,7 +93,7 @@ def run_eda_summary() -> tuple[Path, Path]:
     svg_path.write_text(build_monthly_svg(monthly), encoding="utf-8")
 
     lines = [
-        "# Task 01G — Initial Exploratory Data Analysis (Raw Layer)",
+        "# Task 01G: Initial Exploratory Data Analysis (Raw Layer)",
         "",
         "> **Caution:** Figures below reflect `raw.online_retail_lines` **before** Phase 02 "
         "cleaning, cross-sheet overlap removal (`2010-12`), and non-product code exclusion. "

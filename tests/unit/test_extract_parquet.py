@@ -6,7 +6,7 @@ from pathlib import Path
 import pyarrow.parquet as pq
 from openpyxl import Workbook
 
-from behind_the_sales.ingestion.extract_parquet import extract_workbook_to_parquet
+from src.ingestion.extract_parquet import extract_workbook_to_parquet
 
 
 def test_extract_workbook_to_parquet_preserves_strings_and_lineage(tmp_path: Path) -> None:

@@ -12,7 +12,7 @@ import pyarrow as pa
 import pyarrow.parquet as pq
 from openpyxl import load_workbook
 
-from behind_the_sales.config import get_project_root, load_dataset_config
+from src.config import get_project_root, load_dataset_config
 
 RAW_PARQUET_SCHEMA = pa.schema(
     [

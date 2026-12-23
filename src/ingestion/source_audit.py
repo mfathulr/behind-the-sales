@@ -10,7 +10,7 @@ from typing import Any
 
 from openpyxl import load_workbook
 
-from behind_the_sales.config import get_project_root, load_dataset_config
+from src.config import get_project_root, load_dataset_config
 
 
 def _serialize_cell(value: Any) -> Any:
@@ -166,7 +166,7 @@ def render_audit_markdown(audit: dict[str, Any]) -> str:
     overlap = wb["cross_sheet_date_overlap"]
 
     lines = [
-        "# Task 01A — Local Source-File Audit Report",
+        "# Task 01A: Local Source-File Audit Report",
         "",
         f"- **Audited at (UTC):** `{audit['audited_at_utc']}`",
         f"- **Source file:** `{f['relative_path']}`",
@@ -198,7 +198,7 @@ def render_audit_markdown(audit: dict[str, Any]) -> str:
         lines.extend(
             [
                 "",
-                f"## Schema & Nullability — `{s['sheet_name']}`",
+                f"## Schema & Nullability: `{s['sheet_name']}`",
                 "",
                 (
                     "| Column Header | Non-Null Rows | Null / Blank Rows "

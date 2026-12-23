@@ -4,7 +4,7 @@ import importlib
 
 import pytest
 
-from behind_the_sales.config import (
+from src.config import (
     get_project_root,
     load_dataset_config,
     load_project_config,

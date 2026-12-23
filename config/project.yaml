@@ -2,7 +2,7 @@ project:
   name: Behind the Sales
   slug: behind-the-sales
   positioning: Retail Performance & Customer Behavior Analytics
-  portfolio_level: Senior Data Analyst
+  portfolio_type: End-to-End Retail Analytics Portfolio
 
 paths:
   data_raw: data/raw
