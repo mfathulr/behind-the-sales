@@ -2,7 +2,7 @@
 
 > **Caution:** Figures below reflect `raw.online_retail_lines` **before** Phase 02 cleaning, cross-sheet overlap removal (`2010-12`), and non-product code exclusion. They are diagnostic baselines, not final KPIs.
 
-![Monthly Raw Positive Sales Value](01g_monthly_raw_trend.svg)
+![Monthly Raw Positive Sales Value](03-monthly-raw-trend.svg)
 
 ## Key Initial Observations
 

@@ -83,12 +83,12 @@ def build_monthly_svg(monthly: list[dict]) -> str:
 def run_eda_summary() -> tuple[Path, Path]:
     """Generate 01g_monthly_raw_trend.svg and 01g-initial-eda-summary.md."""
     root = get_project_root()
-    profile_path = root / "reports" / "profiling" / "01e_01f_raw_profile.json"
+    profile_path = root / "reports" / "profiling" / "02-raw-profile.json"
     profile = json.loads(profile_path.read_text(encoding="utf-8"))
     monthly = profile["monthly_raw_summary"]
 
-    svg_path = root / "reports" / "profiling" / "01g_monthly_raw_trend.svg"
-    md_path = root / "reports" / "profiling" / "01g-initial-eda-summary.md"
+    svg_path = root / "reports" / "profiling" / "03-monthly-raw-trend.svg"
+    md_path = root / "reports" / "profiling" / "03-initial-eda-summary.md"
 
     svg_path.write_text(build_monthly_svg(monthly), encoding="utf-8")
 
@@ -99,7 +99,7 @@ def run_eda_summary() -> tuple[Path, Path]:
         "cleaning, cross-sheet overlap removal (`2010-12`), and non-product code exclusion. "
         "They are diagnostic baselines, not final KPIs.",
         "",
-        "![Monthly Raw Positive Sales Value](01g_monthly_raw_trend.svg)",
+        "![Monthly Raw Positive Sales Value](03-monthly-raw-trend.svg)",
         "",
         "## Key Initial Observations",
         "",

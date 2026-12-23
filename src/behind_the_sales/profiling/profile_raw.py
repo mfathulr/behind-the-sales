@@ -559,9 +559,9 @@ def run_profiling() -> tuple[Path, Path, Path, dict[str, Any]]:
 
     profile = profile_raw_table(db_path)
 
-    json_path = root / "reports" / "profiling" / "01e_01f_raw_profile.json"
-    schema_md_path = root / "reports" / "profiling" / "01e-schema-profile.md"
-    dq_md_path = root / "reports" / "data-quality" / "01f-data-quality-profile.md"
+    json_path = root / "reports" / "profiling" / "02-raw-profile.json"
+    schema_md_path = root / "reports" / "profiling" / "02-schema-profile.md"
+    dq_md_path = root / "reports" / "data-quality" / "01-raw-data-quality-profile.md"
 
     json_path.parent.mkdir(parents=True, exist_ok=True)
     dq_md_path.parent.mkdir(parents=True, exist_ok=True)

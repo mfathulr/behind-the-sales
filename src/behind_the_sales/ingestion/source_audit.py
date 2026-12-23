@@ -233,7 +233,7 @@ def run_source_audit() -> tuple[Path, Path, dict[str, Any]]:
     audit = audit_excel_workbook(raw_path, relative_path=raw_rel)
 
     json_path = root / dataset_cfg["metadata_dir"] / "source_audit.json"
-    md_path = root / "reports" / "profiling" / "01a-source-file-audit.md"
+    md_path = root / "reports" / "profiling" / "01-source-file-audit.md"
     json_path.parent.mkdir(parents=True, exist_ok=True)
     md_path.parent.mkdir(parents=True, exist_ok=True)
 
