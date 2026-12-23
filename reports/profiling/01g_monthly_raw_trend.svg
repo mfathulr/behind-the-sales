@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="360" viewBox="0 0 980 360" style="font-family:Segoe UI,Arial,sans-serif;background:#ffffff;">
+<text x="75" y="26" font-size="16" font-weight="700" fill="#1e293b">Monthly Raw Positive Sales Value (GBP) — Before Overlap Removal</text>
+<text x="75" y="42" font-size="11" fill="#64748b">Note: 2010-12 is inflated by 9-day cross-sheet overlap (22,523 duplicate rows); 2011-12 is partial (ends Dec 9).</text>
+<line x1="75" y1="290.0" x2="955" y2="290.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="67" y="294.0" font-size="10" text-anchor="end" fill="#475569">£0k</text>
+<line x1="75" y1="228.8" x2="955" y2="228.8" stroke="#e2e8f0" stroke-width="1"/>
+<text x="67" y="232.8" font-size="10" text-anchor="end" fill="#475569">£377k</text>
+<line x1="75" y1="167.5" x2="955" y2="167.5" stroke="#e2e8f0" stroke-width="1"/>
+<text x="67" y="171.5" font-size="10" text-anchor="end" fill="#475569">£755k</text>
+<line x1="75" y1="106.2" x2="955" y2="106.2" stroke="#e2e8f0" stroke-width="1"/>
+<text x="67" y="110.2" font-size="10" text-anchor="end" fill="#475569">£1,132k</text>
+<line x1="75" y1="45.0" x2="955" y2="45.0" stroke="#e2e8f0" stroke-width="1"/>
+<text x="67" y="49.0" font-size="10" text-anchor="end" fill="#475569">£1,509k</text>
+<rect x="80.6" y="156.0" width="23.9" height="134.0" rx="2" fill="#2563eb"><title>2009-12: £825,685.76</title></rect>
+<text x="92.6" y="304.0" font-size="9" text-anchor="end" fill="#334155" transform="rotate(-45 92.6 304.0)">2009-12</text>
+<rect x="115.8" y="184.1" width="23.9" height="105.9" rx="2" fill="#2563eb"><title>2010-01: £652,708.50</title></rect>
+<text x="127.8" y="304.0" font-size="9" text-anchor="end" fill="#334155" transform="rotate(-45 127.8 304.0)">2010-01</text>
+<rect x="151.0" y="200.2" width="23.9" height="89.8" rx="2" fill="#2563eb"><title>2010-02: £553,339.74</title></rect>
+<text x="163.0" y="304.0" font-size="9" text-anchor="end" fill="#334155" transform="rotate(-45 163.0 304.0)">2010-02</text>
+<rect x="186.2" y="154.7" width="23.9" height="135.3" rx="2" fill="#2563eb"><title>2010-03: £833,570.13</title></rect>
+<text x="198.2" y="304.0" font-size="9" text-anchor="end" fill="#334155" transform="rotate(-45 198.2 304.0)">2010-03</text>
+<rect x="221.4" y="179.4" width="23.9" height="110.6" rx="2" fill="#2563eb"><title>2010-04: £681,528.99</title></rect>
+<text x="233.4" y="304.0" font-size="9" text-anchor="end" fill="#334155" transform="rotate(-45 233.4 304.0)">2010-04</text>
+<rect x="256.6" y="182.9" width="23.9" height="107.1" rx="2" fill="#2563eb"><title>2010-05: £659,858.86</title></rect>
+<text x="268.6" y="304.0" font-size="9" text-anchor="end" fill="#334155" transform="rotate(-45 268.6 304.0)">2010-05</text>
+<rect x="291.8" y="167.9" width="23.9" height="122.1" rx="2" fill="#2563eb"><title>2010-06: £752,270.14</title></rect>
+<text x="303.8" y="304.0" font-size="9" text-anchor="end" fill="#334155" transform="rotate(-45 303.8 304.0)">2010-06</text>
+<rect x="327.0" y="184.4" width="23.9" height="105.6" rx="2" fill="#2563eb"><title>2010-07: £650,712.94</title></rect>
+<text x="339.0" y="304.0" font-size="9" text-anchor="end" fill="#334155" transform="rotate(-45 339.0 304.0)">2010-07</text>
+<rect x="362.2" y="176.8" width="23.9" height="113.2" rx="2" fill="#2563eb"><title>2010-08: £697,274.91</title></rect>
+<text x="374.2" y="304.0" font-size="9" text-anchor="end" fill="#334155" transform="rotate(-45 374.2 304.0)">2010-08</text>
+<rect x="397.4" y="140.0" width="23.9" height="150.0" rx="2" fill="#2563eb"><title>2010-09: £924,333.01</title></rect>
+<text x="409.4" y="304.0" font-size="9" text-anchor="end" fill="#334155" transform="rotate(-45 409.4 304.0)">2010-09</text>
+<rect x="432.6" y="100.8" width="23.9" height="189.2" rx="2" fill="#2563eb"><title>2010-10: £1,165,483.91</title></rect>
+<text x="444.6" y="304.0" font-size="9" text-anchor="end" fill="#334155" transform="rotate(-45 444.6 304.0)">2010-10</text>
+<rect x="467.8" y="51.4" width="23.9" height="238.6" rx="2" fill="#2563eb"><title>2010-11: £1,470,272.48</title></rect>
+<text x="479.8" y="304.0" font-size="9" text-anchor="end" fill="#334155" transform="rotate(-45 479.8 304.0)">2010-11</text>
+<rect x="503.0" y="85.1" width="23.9" height="204.9" rx="2" fill="#d97706"><title>2010-12: £1,262,598.79</title></rect>
+<text x="515.0" y="304.0" font-size="9" text-anchor="end" fill="#334155" transform="rotate(-45 515.0 304.0)">2010-12</text>
+<rect x="538.2" y="177.8" width="23.9" height="112.2" rx="2" fill="#2563eb"><title>2011-01: £691,364.56</title></rect>
+<text x="550.2" y="304.0" font-size="9" text-anchor="end" fill="#334155" transform="rotate(-45 550.2 304.0)">2011-01</text>
+<rect x="573.4" y="205.0" width="23.9" height="85.0" rx="2" fill="#2563eb"><title>2011-02: £523,631.89</title></rect>
+<text x="585.4" y="304.0" font-size="9" text-anchor="end" fill="#334155" transform="rotate(-45 585.4 304.0)">2011-02</text>
+<rect x="608.6" y="173.5" width="23.9" height="116.5" rx="2" fill="#2563eb"><title>2011-03: £717,639.36</title></rect>
+<text x="620.6" y="304.0" font-size="9" text-anchor="end" fill="#334155" transform="rotate(-45 620.6 304.0)">2011-03</text>
+<rect x="643.8" y="202.7" width="23.9" height="87.3" rx="2" fill="#2563eb"><title>2011-04: £537,808.62</title></rect>
+<text x="655.8" y="304.0" font-size="9" text-anchor="end" fill="#334155" transform="rotate(-45 655.8 304.0)">2011-04</text>
+<rect x="679.0" y="164.9" width="23.9" height="125.1" rx="2" fill="#2563eb"><title>2011-05: £770,536.02</title></rect>
+<text x="691.0" y="304.0" font-size="9" text-anchor="end" fill="#334155" transform="rotate(-45 691.0 304.0)">2011-05</text>
+<rect x="714.2" y="166.4" width="23.9" height="123.6" rx="2" fill="#2563eb"><title>2011-06: £761,739.90</title></rect>
+<text x="726.2" y="304.0" font-size="9" text-anchor="end" fill="#334155" transform="rotate(-45 726.2 304.0)">2011-06</text>
+<rect x="749.4" y="173.3" width="23.9" height="116.7" rx="2" fill="#2563eb"><title>2011-07: £719,221.19</title></rect>
+<text x="761.4" y="304.0" font-size="9" text-anchor="end" fill="#334155" transform="rotate(-45 761.4 304.0)">2011-07</text>
+<rect x="784.6" y="166.8" width="23.9" height="123.2" rx="2" fill="#2563eb"><title>2011-08: £759,138.38</title></rect>
+<text x="796.6" y="304.0" font-size="9" text-anchor="end" fill="#334155" transform="rotate(-45 796.6 304.0)">2011-08</text>
+<rect x="819.8" y="118.2" width="23.9" height="171.8" rx="2" fill="#2563eb"><title>2011-09: £1,058,590.17</title></rect>
+<text x="831.8" y="304.0" font-size="9" text-anchor="end" fill="#334155" transform="rotate(-45 831.8 304.0)">2011-09</text>
+<rect x="855.0" y="102.5" width="23.9" height="187.5" rx="2" fill="#2563eb"><title>2011-10: £1,154,979.30</title></rect>
+<text x="867.0" y="304.0" font-size="9" text-anchor="end" fill="#334155" transform="rotate(-45 867.0 304.0)">2011-10</text>
+<rect x="890.2" y="45.0" width="23.9" height="245.0" rx="2" fill="#2563eb"><title>2011-11: £1,509,496.33</title></rect>
+<text x="902.2" y="304.0" font-size="9" text-anchor="end" fill="#334155" transform="rotate(-45 902.2 304.0)">2011-11</text>
+<rect x="925.4" y="186.3" width="23.9" height="103.7" rx="2" fill="#94a3b8"><title>2011-12: £638,810.68</title></rect>
+<text x="937.4" y="304.0" font-size="9" text-anchor="end" fill="#334155" transform="rotate(-45 937.4 304.0)">2011-12</text>
+<rect x="700" y="16" width="10" height="10" fill="#2563eb"/>
+<text x="714" y="25" font-size="10" fill="#334155">Regular Month</text>
+<rect x="795" y="16" width="10" height="10" fill="#d97706"/>
+<text x="809" y="25" font-size="10" fill="#334155">2010-12 Overlap</text>
+<rect x="895" y="16" width="10" height="10" fill="#94a3b8"/>
+<text x="909" y="25" font-size="10" fill="#334155">2011-12 Partial</text>
+</svg>

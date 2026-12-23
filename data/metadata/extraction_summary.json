@@ -1,0 +1,21 @@
+{
+  "extracted_at_utc": "2026-12-23T08:41:12+00:00",
+  "source_file": "online_retail_II.xlsx",
+  "total_rows_extracted": 1067371,
+  "outputs": [
+    {
+      "sheet_name": "Year 2009-2010",
+      "parquet_file": "online_retail_2009_2010.parquet",
+      "row_count": 525461,
+      "parquet_num_rows": 525461,
+      "size_bytes": 7111938
+    },
+    {
+      "sheet_name": "Year 2010-2011",
+      "parquet_file": "online_retail_2010_2011.parquet",
+      "row_count": 541910,
+      "parquet_num_rows": 541910,
+      "size_bytes": 7200485
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "audited_at_utc": "2026-12-23T08:23:20+00:00",
+  "file": {
+    "name": "online_retail_II.xlsx",
+    "relative_path": "data/raw/online_retail_II.xlsx",
+    "size_bytes": 45622278,
+    "size_mb": 43.51,
+    "modified_at_utc": "2026-12-23T07:45:27+00:00",
+    "format": "xlsx"
+  },
+  "workbook": {
+    "sheet_count": 2,
+    "sheet_names": [
+      "Year 2009-2010",
+      "Year 2010-2011"
+    ],
+    "total_row_count": 1067371,
+    "headers_identical_across_sheets": true,
+    "cross_sheet_date_overlap": {
+      "checked": true,
+      "overlap_detected": true,
+      "overlap_start": "2010-12-01 08:26:00",
+      "overlap_end": "2010-12-09 20:01:00"
+    }
+  },
+  "sheets": [
+    {
+      "sheet_name": "Year 2009-2010",
+      "column_count": 8,
+      "headers": [
+        "Invoice",
+        "StockCode",
+        "Description",
+        "Quantity",
+        "InvoiceDate",
+        "Price",
+        "Customer ID",
+        "Country"
+      ],
+      "row_count": 525461,
+      "null_counts": {
+        "Invoice": 0,
+        "StockCode": 0,
+        "Description": 2928,
+        "Quantity": 0,
+        "InvoiceDate": 0,
+        "Price": 0,
+        "Customer ID": 107927,
+        "Country": 0
+      },
+      "non_null_counts": {
+        "Invoice": 525461,
+        "StockCode": 525461,
+        "Description": 522533,
+        "Quantity": 525461,
+        "InvoiceDate": 525461,
+        "Price": 525461,
+        "Customer ID": 417534,
+        "Country": 525461
+      },
+      "observed_types": {
+        "Invoice": {
+          "int": 515252,
+          "str": 10209
+        },
+        "StockCode": {
+          "int": 445349,
+          "str": 80112
+        },
+        "Description": {
+          "NoneType": 2928,
+          "int": 3,
+          "str": 522530
+        },
+        "Quantity": {
+          "int": 525461
+        },
+        "InvoiceDate": {
+          "datetime": 525461
+        },
+        "Price": {
+          "float": 519941,
+          "int": 5520
+        },
+        "Customer ID": {
+          "NoneType": 107927,
+          "int": 417534
+        },
+        "Country": {
+          "str": 525461
+        }
+      },
+      "min_invoice_date": "2009-12-01 07:45:00",
+      "max_invoice_date": "2010-12-09 20:01:00",
+      "sample_rows": [
+        {
+          "Invoice": 489434,
+          "StockCode": 85048,
+          "Description": "15CM CHRISTMAS GLASS BALL 20 LIGHTS",
+          "Quantity": 12,
+          "InvoiceDate": "2009-12-01 07:45:00",
+          "Price": 6.95,
+          "Customer ID": 13085,
+          "Country": "United Kingdom"
+        },
+        {
+          "Invoice": 489434,
+          "StockCode": "79323P",
+          "Description": "PINK CHERRY LIGHTS",
+          "Quantity": 12,
+          "InvoiceDate": "2009-12-01 07:45:00",
+          "Price": 6.75,
+          "Customer ID": 13085,
+          "Country": "United Kingdom"
+        },
+        {
+          "Invoice": 489434,
+          "StockCode": "79323W",
+          "Description": " WHITE CHERRY LIGHTS",
+          "Quantity": 12,
+          "InvoiceDate": "2009-12-01 07:45:00",
+          "Price": 6.75,
+          "Customer ID": 13085,
+          "Country": "United Kingdom"
+        }
+      ]
+    },
+    {
+      "sheet_name": "Year 2010-2011",
+      "column_count": 8,
+      "headers": [
+        "Invoice",
+        "StockCode",
+        "Description",
+        "Quantity",
+        "InvoiceDate",
+        "Price",
+        "Customer ID",
+        "Country"
+      ],
+      "row_count": 541910,
+      "null_counts": {
+        "Invoice": 0,
+        "StockCode": 0,
+        "Description": 1454,
+        "Quantity": 0,
+        "InvoiceDate": 0,
+        "Price": 0,
+        "Customer ID": 135080,
+        "Country": 0
+      },
+      "non_null_counts": {
+        "Invoice": 541910,
+        "StockCode": 541910,
+        "Description": 540456,
+        "Quantity": 541910,
+        "InvoiceDate": 541910,
+        "Price": 541910,
+        "Customer ID": 406830,
+        "Country": 541910
+      },
+      "observed_types": {
+        "Invoice": {
+          "int": 532619,
+          "str": 9291
+        },
+        "StockCode": {
+          "int": 487036,
+          "str": 54874
+        },
+        "Description": {
+          "NoneType": 1454,
+          "int": 1,
+          "str": 540455
+        },
+        "Quantity": {
+          "int": 541910
+        },
+        "InvoiceDate": {
+          "datetime": 541910
+        },
+        "Price": {
+          "float": 537406,
+          "int": 4504
+        },
+        "Customer ID": {
+          "NoneType": 135080,
+          "int": 406830
+        },
+        "Country": {
+          "str": 541910
+        }
+      },
+      "min_invoice_date": "2010-12-01 08:26:00",
+      "max_invoice_date": "2011-12-09 12:50:00",
+      "sample_rows": [
+        {
+          "Invoice": 536365,
+          "StockCode": "85123A",
+          "Description": "WHITE HANGING HEART T-LIGHT HOLDER",
+          "Quantity": 6,
+          "InvoiceDate": "2010-12-01 08:26:00",
+          "Price": 2.55,
+          "Customer ID": 17850,
+          "Country": "United Kingdom"
+        },
+        {
+          "Invoice": 536365,
+          "StockCode": 71053,
+          "Description": "WHITE METAL LANTERN",
+          "Quantity": 6,
+          "InvoiceDate": "2010-12-01 08:26:00",
+          "Price": 3.39,
+          "Customer ID": 17850,
+          "Country": "United Kingdom"
+        },
+        {
+          "Invoice": 536365,
+          "StockCode": "84406B",
+          "Description": "CREAM CUPID HEARTS COAT HANGER",
+          "Quantity": 8,
+          "InvoiceDate": "2010-12-01 08:26:00",
+          "Price": 2.75,
+          "Customer ID": 17850,
+          "Country": "United Kingdom"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "manifest_version": "1.0",
+  "generated_at_utc": "2026-12-23T08:32:56+00:00",
+  "dataset": {
+    "name": "UCI Online Retail II",
+    "source_url": "https://archive.ics.uci.edu/dataset/502/online+retail+ii",
+    "doi": "10.24432/C5CG6D",
+    "license": "CC BY 4.0"
+  },
+  "source_file": {
+    "name": "online_retail_II.xlsx",
+    "relative_path": "data/raw/online_retail_II.xlsx",
+    "format": "xlsx",
+    "size_bytes": 45622278,
+    "size_mb": 43.51,
+    "modified_at_utc": "2026-12-23T07:45:27+00:00",
+    "sha256": "bcbe73b35f5b7babf197fb0cb983a11f5d9ff929078d4aa53d171b1f2df2e980"
+  },
+  "verified_structure": {
+    "audited_at_utc": "2026-12-23T08:23:20+00:00",
+    "sheet_count": 2,
+    "sheet_names": [
+      "Year 2009-2010",
+      "Year 2010-2011"
+    ],
+    "total_row_count": 1067371,
+    "headers_identical_across_sheets": true,
+    "cross_sheet_date_overlap": {
+      "checked": true,
+      "overlap_detected": true,
+      "overlap_start": "2010-12-01 08:26:00",
+      "overlap_end": "2010-12-09 20:01:00"
+    },
+    "sheets": [
+      {
+        "sheet_name": "Year 2009-2010",
+        "row_count": 525461,
+        "headers": [
+          "Invoice",
+          "StockCode",
+          "Description",
+          "Quantity",
+          "InvoiceDate",
+          "Price",
+          "Customer ID",
+          "Country"
+        ],
+        "min_invoice_date": "2009-12-01 07:45:00",
+        "max_invoice_date": "2010-12-09 20:01:00"
+      },
+      {
+        "sheet_name": "Year 2010-2011",
+        "row_count": 541910,
+        "headers": [
+          "Invoice",
+          "StockCode",
+          "Description",
+          "Quantity",
+          "InvoiceDate",
+          "Price",
+          "Customer ID",
+          "Country"
+        ],
+        "min_invoice_date": "2010-12-01 08:26:00",
+        "max_invoice_date": "2011-12-09 12:50:00"
+      }
+    ]
+  }
+}
