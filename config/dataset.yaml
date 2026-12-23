@@ -1,0 +1,11 @@
+dataset:
+  name: UCI Online Retail II
+  source_url: https://archive.ics.uci.edu/dataset/502/online+retail+ii
+  doi: 10.24432/C5CG6D
+  license: CC BY 4.0
+  raw_file: data/raw/online_retail_II.xlsx
+  sheets:
+    - Year 2009-2010
+    - Year 2010-2011
+  staging_dir: data/staging
+  metadata_dir: data/metadata

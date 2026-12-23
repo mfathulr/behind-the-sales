@@ -1,0 +1,15 @@
+project:
+  name: Behind the Sales
+  slug: behind-the-sales
+  positioning: Retail Performance & Customer Behavior Analytics
+  portfolio_level: Senior Data Analyst
+
+paths:
+  data_raw: data/raw
+  data_staging: data/staging
+  data_processed: data/processed
+  data_metadata: data/metadata
+  database_file: database/behind_the_sales.duckdb
+  sql_dir: sql
+  reports_dir: reports
+  docs_dir: docs

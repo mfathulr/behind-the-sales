@@ -1,0 +1,50 @@
+# Python environments
+.venv/
+venv/
+env/
+
+# Python caches & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw, staging, and processed data (keep .gitkeep and data/metadata/)
+data/raw/*
+!data/raw/.gitkeep
+data/staging/*
+!data/staging/.gitkeep
+data/processed/*
+!data/processed/.gitkeep
+
+# Raw data and binary analytics files
+*.xlsx
+*.xls
+*.parquet
+*.duckdb
+*.duckdb.wal
+*.duckdb.tmp
+
+# Environment secrets
+.env
+.env.*
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+*.swo
