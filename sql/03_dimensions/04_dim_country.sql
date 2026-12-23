@@ -10,6 +10,10 @@ WITH distinct_countries AS (
 SELECT
     country,
     CASE
+        WHEN country = 'EIRE' THEN 'Ireland'
+        ELSE country
+    END AS country_display,
+    CASE
         WHEN country = 'United Kingdom' THEN 'United Kingdom'
         ELSE 'International'
     END AS market_group,

@@ -40,6 +40,24 @@ repeat_stats AS (
         COUNT(*) AS total_identified_buyers,
         SUM(CASE WHEN is_repeat_customer THEN 1 ELSE 0 END) AS repeat_customers
     FROM marts.mart_customer_summary
+),
+yoy_11m AS (
+    SELECT
+        SUM(CASE WHEN year = 2010 THEN CAST(gross_sales AS DOUBLE) ELSE 0 END) AS gs_2010,
+        SUM(CASE WHEN year = 2011 THEN CAST(gross_sales AS DOUBLE) ELSE 0 END) AS gs_2011,
+        SUM(CASE WHEN year = 2010 THEN orders ELSE 0 END) AS ord_2010,
+        SUM(CASE WHEN year = 2011 THEN orders ELSE 0 END) AS ord_2011
+    FROM marts.mart_sales_monthly
+    WHERE month BETWEEN 1 AND 11 AND year IN (2010, 2011)
+),
+cancel_top2 AS (
+    SELECT SUM(CAST(cancellation_value AS DOUBLE)) AS top2_cancel
+    FROM (
+        SELECT cancellation_value
+        FROM marts.mart_cancellations_invoices
+        ORDER BY cancellation_value DESC
+        LIMIT 2
+    )
 )
 SELECT
     f.gross_sales,
@@ -48,6 +66,18 @@ SELECT
     ROUND(
         CAST(f.cancellation_value AS DOUBLE) / NULLIF(CAST(f.gross_sales AS DOUBLE), 0), 6
     ) AS cancellation_rate,
+    ROUND(
+        (CAST(f.cancellation_value AS DOUBLE) - c2.top2_cancel)
+        / NULLIF(CAST(f.gross_sales AS DOUBLE) - c2.top2_cancel, 0),
+        6
+    ) AS cancel_rate_ex_top2,
+    ROUND((y.gs_2011 - y.gs_2010) / NULLIF(y.gs_2010, 0), 6) AS yoy_gross_sales_pct,
+    ROUND((CAST(y.ord_2011 AS DOUBLE) - y.ord_2010) / NULLIF(y.ord_2010, 0), 6) AS yoy_orders_pct,
+    ROUND(
+        ((y.gs_2011 / NULLIF(y.ord_2011, 0)) - (y.gs_2010 / NULLIF(y.ord_2010, 0)))
+        / NULLIF(y.gs_2010 / NULLIF(y.ord_2010, 0), 0),
+        6
+    ) AS yoy_aov_pct,
     f.orders,
     f.cancellation_invoices,
     f.units_sold,
@@ -62,4 +92,6 @@ SELECT
         CAST(f.unidentified_gross_sales AS DOUBLE) / NULLIF(CAST(f.gross_sales AS DOUBLE), 0), 6
     ) AS unidentified_sales_share
 FROM fact_totals f
-CROSS JOIN repeat_stats r;
+CROSS JOIN repeat_stats r
+CROSS JOIN yoy_11m y
+CROSS JOIN cancel_top2 c2;

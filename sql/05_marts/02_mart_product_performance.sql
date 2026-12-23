@@ -6,6 +6,7 @@ WITH prod_agg AS (
     SELECT
         f.stock_code_norm,
         p.canonical_description,
+        p.short_label,
         CAST(
             SUM(CASE WHEN f.record_category = 'eligible_sale' THEN f.line_amount ELSE 0 END)
             AS DECIMAL(18, 2)
@@ -23,7 +24,7 @@ WITH prod_agg AS (
     FROM core.fact_sales_lines f
     INNER JOIN core.dim_product p ON f.stock_code_norm = p.stock_code_norm
     WHERE f.record_category IN ('eligible_sale', 'cancellation')
-    GROUP BY f.stock_code_norm, p.canonical_description
+    GROUP BY f.stock_code_norm, p.canonical_description, p.short_label
 ),
 ranked AS (
     SELECT
@@ -45,6 +46,7 @@ ranked AS (
 SELECT
     stock_code_norm,
     canonical_description,
+    short_label,
     revenue_rank,
     gross_sales,
     cancellation_value,

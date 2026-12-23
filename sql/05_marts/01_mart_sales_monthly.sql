@@ -71,6 +71,11 @@ SELECT
     year,
     month,
     is_partial_month,
+    is_partial_month AS is_partial_period,
+    CASE
+        WHEN is_partial_month THEN 'Partial (s.d. 9 Des)'
+        ELSE 'Full Month'
+    END AS period_status,
     gross_sales,
     cancellation_value,
     net_sales_proxy,
@@ -84,6 +89,10 @@ SELECT
     identified_gross_sales,
     unidentified_gross_sales,
     unidentified_sales_share,
+    CASE
+        WHEN is_partial_month THEN NULL
+        ELSE CAST(gross_sales - prev_month_gross_sales AS DECIMAL(18, 2))
+    END AS mom_gross_sales_delta,
     CASE
         WHEN is_partial_month THEN NULL
         ELSE ROUND(

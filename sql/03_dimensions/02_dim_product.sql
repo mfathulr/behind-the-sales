@@ -41,6 +41,11 @@ sku_summary AS (
 SELECT
     s.stock_code_norm,
     COALESCE(c.canonical_description, 'UNKNOWN DESCRIPTION') AS canonical_description,
+    CASE
+        WHEN LENGTH(COALESCE(c.canonical_description, 'UNKNOWN DESCRIPTION')) > 28
+            THEN LEFT(COALESCE(c.canonical_description, 'UNKNOWN DESCRIPTION'), 25) || '...'
+        ELSE COALESCE(c.canonical_description, 'UNKNOWN DESCRIPTION')
+    END AS short_label,
     s.distinct_description_count,
     s.is_non_product_code,
     s.first_seen_date,

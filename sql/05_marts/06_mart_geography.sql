@@ -5,6 +5,7 @@ CREATE OR REPLACE TABLE marts.mart_geography AS
 WITH geo_agg AS (
     SELECT
         f.country,
+        c.country_display,
         c.market_group,
         c.is_ambiguous_label,
         CAST(
@@ -28,10 +29,11 @@ WITH geo_agg AS (
     FROM core.fact_sales_lines f
     INNER JOIN core.dim_country c ON f.country = c.country
     WHERE f.record_category IN ('eligible_sale', 'cancellation')
-    GROUP BY f.country, c.market_group, c.is_ambiguous_label
+    GROUP BY f.country, c.country_display, c.market_group, c.is_ambiguous_label
 )
 SELECT
     country,
+    country_display,
     market_group,
     is_ambiguous_label,
     gross_sales,
